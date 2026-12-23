@@ -1,0 +1,20 @@
+{
+  "data": "SIMULATED, fixed seed 20261223",
+  "members": 500,
+  "months": 6,
+  "transactions": 29184,
+  "total_spend_inr": 276556661.85,
+  "actual_reward_inr": 6757328.15,
+  "optimal_reward_inr": 9295237.68,
+  "leakage_inr_6m": 2537909.53,
+  "uplift_pct_vs_actual": 37.56,
+  "actual_reward_rate_pct": 2.44,
+  "optimal_reward_rate_pct": 3.36,
+  "misrouted_share_pct": 40.96,
+  "top_leakage_category": "travel",
+  "top_category_leakage_inr": 1505224.46,
+  "top_category_leakage_share_pct": 59.31,
+  "prompt_capture_scenario_pct": 70.0,
+  "annualised_recovered_inr_scenario": 3553073.34,
+  "recovered_per_member_year_inr_scenario": 7106.15
+}

@@ -1,0 +1,19 @@
+{
+  "data": "SIMULATED, fixed seed 20261224",
+  "requests": 8000,
+  "overall_breach_rate_pct": 14.8,
+  "scenario_breach_rate_pct": 10.09,
+  "breaches_avoided_scenario": 377,
+  "worst_category": "rewards_help",
+  "worst_category_breach_pct": 17.8,
+  "nri_breach_pct": 19.8,
+  "hni_breach_pct": 12.8,
+  "median_first_response_min": 36.3,
+  "email_median_first_response_min": 105.5,
+  "vendor_handoff_share_pct": 58.01,
+  "rework_rate_pct": 10.39,
+  "scenario_rework_rate_pct": 6.99,
+  "csat_breached": 3.81,
+  "csat_met_sla": 4.63,
+  "urgent_breach_pct": 28.48
+}

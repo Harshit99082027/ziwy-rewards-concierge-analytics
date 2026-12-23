@@ -1,0 +1,17 @@
+{
+  "data": "SIMULATED, fixed seed 20261225",
+  "members": 4000,
+  "total_balance_pts": 208798312,
+  "expiring_90d_pts": 27521770,
+  "expiring_90d_share_pct": 13.18,
+  "expiring_30d_pts": 11577898,
+  "expected_breakage_inr_90d": 4630228.55,
+  "scenario_breakage_inr_90d": 2996490.86,
+  "saved_inr_scenario": 1633737.69,
+  "breakage_reduction_pct_scenario": 35.28,
+  "members_at_risk_20k_pts": 293,
+  "at_risk_breakage_share_pct": 35.75,
+  "dormant_breakage_share_pct": 59.79,
+  "nri_breakage_inr": 1564306.62,
+  "saved_per_at_risk_member_inr": 2736.49
+}

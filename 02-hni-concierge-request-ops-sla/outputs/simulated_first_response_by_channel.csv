@@ -1,0 +1,5 @@
+channel,requests,median_first_response_min,breach_rate
+app,3222,32.8,0.148
+call,1203,33.4,0.144
+email,830,105.5,0.148
+whatsapp,2745,33.1,0.15
